@@ -1,0 +1,69 @@
+:root {
+  color-scheme: light;
+  font-family: system-ui, sans-serif;
+  color: #24372c;
+  background: #f3f6f0;
+  line-height: 1.65;
+}
+
+body {
+  margin: 0;
+}
+
+header, main {
+  box-sizing: border-box;
+  max-width: 48rem;
+  margin-inline: auto;
+  padding-inline: clamp(1rem, 5vw, 3rem);
+}
+
+header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: .5rem 1.5rem;
+  padding-block: 1.25rem;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem 1rem;
+}
+
+main {
+  padding-block: clamp(1.25rem, 5vw, 3rem) 3rem;
+  background: #fff;
+  border-top: 3px solid #749381;
+  overflow-wrap: anywhere;
+}
+
+h1, h2 {
+  line-height: 1.25;
+  text-wrap: balance;
+}
+
+h1 {
+  margin-top: 0;
+  font-size: clamp(2rem, 6vw, 3rem);
+}
+
+h2 {
+  margin-top: 2rem;
+  font-size: 1.25rem;
+}
+
+a {
+  color: #22553e;
+  text-underline-offset: .18em;
+}
+
+a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+
+a[aria-current="page"] {
+  font-weight: 700;
+}
